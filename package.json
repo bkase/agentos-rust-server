@@ -1,0 +1,17 @@
+{
+  "name": "agentos-play",
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "build": "bash build.sh",
+    "start": "npx tsx src/main.ts",
+    "dev": "bash build.sh && npx tsx src/main.ts"
+  },
+  "devDependencies": {
+    "tsx": "^4.21.0"
+  },
+  "dependencies": {
+    "@rivet-dev/agent-os-core": "latest",
+    "@rivet-dev/agent-os-common": "latest"
+  }
+}
